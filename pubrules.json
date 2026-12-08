@@ -18,5 +18,22 @@
     "wheels": "https://storage.sustenaut.eu/wheels",
     "terraform": "https://storage.sustenaut.eu/terraform",
     "pypi": "https://storage.sustenaut.eu/pypi"
+  },
+  "deploy": {
+    "providers": [{"distribution": "pubdeploy", "wheel": "https://github.com/Sustenaut/pubdeploy/releases/download/v0.14.3/pubdeploy-0.14.3-py3-none-any.whl", "sha256": "5650785d7af6faceae25d763e696eed9d00220776e69caf706b9e2d45920a2b6"}, {"distribution": "pubsec", "wheel": "https://github.com/Sustenaut/pubsec/releases/download/v0.3.0/pubsec-0.3.0-py3-none-any.whl", "sha256": "a9036c741e29098cdd04baf64c7873e0ff1dd6e7bde12e9671a3940370724e18"}],
+    "version": 2,
+    "needs": [
+      {
+        "type": "auth.permissions",
+        "realm": "team",
+        "client": "sustenaut.eu",
+        "roles": [
+          {
+            "name": "estimate",
+            "description": "Read the estimate models at estimate.sustenaut.eu"
+          }
+        ]
+      }
+    ]
   }
 }
