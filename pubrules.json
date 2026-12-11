@@ -20,7 +20,18 @@
     "pypi": "https://storage.sustenaut.eu/pypi"
   },
   "deploy": {
-    "providers": [{"distribution": "pubdeploy", "wheel": "https://github.com/Sustenaut/pubdeploy/releases/download/v0.14.3/pubdeploy-0.14.3-py3-none-any.whl", "sha256": "5650785d7af6faceae25d763e696eed9d00220776e69caf706b9e2d45920a2b6"}, {"distribution": "pubsec", "wheel": "https://github.com/Sustenaut/pubsec/releases/download/v0.3.0/pubsec-0.3.0-py3-none-any.whl", "sha256": "a9036c741e29098cdd04baf64c7873e0ff1dd6e7bde12e9671a3940370724e18"}],
+    "providers": [
+      {
+        "distribution": "pubdeploy",
+        "wheel": "https://github.com/Sustenaut/pubdeploy/releases/download/v0.18.0/pubdeploy-0.18.0-py3-none-any.whl",
+        "sha256": "a72b7acf12cff2c73d9460032d8d0f69c0fa43f12600b823ac5213f53014eca0"
+      },
+      {
+        "distribution": "pubsec",
+        "wheel": "https://github.com/Sustenaut/pubsec/releases/download/v0.8.0/pubsec-0.8.0-py3-none-any.whl",
+        "sha256": "637d5e508a067e6b0b21f9216fa421413ece6229a412e6c68e273aa20f852f7e"
+      }
+    ],
     "version": 2,
     "needs": [
       {
@@ -35,5 +46,9 @@
         ]
       }
     ]
+  },
+  "bitwarden": {
+    "version": 1,
+    "project": "Sustenaut"
   }
 }
