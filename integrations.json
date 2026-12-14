@@ -1,9 +1,10 @@
 {
+  "version": 2,
   "uses": [
     {
       "plugin": "bitwarden.secrets",
       "paths": [
-        "with-secrets.json"
+        "pubrules.json"
       ],
       "mode": "required"
     },
@@ -84,6 +85,20 @@
     {
       "path": "tests/**",
       "reason": "Fakes and test data"
+    }
+  ],
+  "outside_caller": [
+    {
+      "path": "build.py",
+      "program": "git",
+      "until": "2026-12-31",
+      "reason": "Not moved onto Caller.run yet, when the nightly moved the integrations scan"
+    },
+    {
+      "path": "estimate/site.py",
+      "program": "git",
+      "until": "2026-12-31",
+      "reason": "Not moved onto Caller.run yet, when the nightly moved the integrations scan"
     }
   ]
 }
