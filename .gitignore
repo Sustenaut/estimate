@@ -9,3 +9,8 @@ site/
 .wrangler/
 .dev.vars
 node_modules/
+
+# What the suite's runs write (make functional, links, coverage).
+/coverage/
+# Python's coverage, run by hand.
+.coverage
